@@ -1,0 +1,163 @@
+/* Full page background */
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #6a5acd, #836fff, #8a2be2);
+  background-size: cover;
+  padding: 20px;
+}
+
+/* Card */
+.login-card {
+  width: 380px;
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.8s ease;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  margin-bottom: 5px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #4b0082;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.input-group input:focus {
+  border-color: #6a5acd;
+  box-shadow: 0 0 8px rgba(106, 90, 205, 0.4);
+}
+
+.options {
+  text-align: right;
+}
+
+.forgot {
+  font-size: 14px;
+  color: #6a5acd;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #6a5acd;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #5b50d8;
+}
+
+/* Divider */
+.divider {
+  text-align: center;
+  margin: 18px 0;
+  border-bottom: 1px solid #ddd;
+  line-height: 0;
+}
+
+.divider:after {
+  content: "or";
+  background: #fff;
+  padding: 0 10px;
+  color: #555;
+}
+
+/* Google Button */
+.google-btn {
+  width: 100%;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+
+  background: #fff;
+  border: 1px solid #999;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.google-btn img {
+  width: 18px;
+}
+
+.google-btn:hover {
+  background: #f7f7f7;
+}
+
+/* Register */
+.register-text {
+  margin-top: 18px;
+  text-align: center;
+  color: #444;
+}
+
+.register-text span {
+  color: #6a5acd;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.register-text span:hover {
+  text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

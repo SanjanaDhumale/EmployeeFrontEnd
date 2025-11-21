@@ -1,0 +1,103 @@
+.home-container {
+  min-height: 100vh;
+  background: linear-gradient(140deg, #6a5acd, #836fff, #8a2be2);
+  color: white;
+  padding-bottom: 40px;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #ffd700;
+}
+
+.nav-links button {
+  margin-left: 18px;
+  padding: 10px 18px;
+  background: white;
+  border: none;
+  color: #6a5acd;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links button:hover {
+  background: #f1f1f1;
+}
+
+/* Logout Button */
+.logout-btn {
+  background: #ff4d4d !important;
+  color: white !important;
+}
+
+.logout-btn:hover {
+  background: #e63939 !important;
+}
+
+/* HERO SECTION */
+.hero {
+  text-align: center;
+  margin-top: 60px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 44px;
+  font-weight: bold;
+}
+
+.hero h1 span {
+  color: #ffd700;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* FEATURE CARDS */
+.cards-section {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 280px;
+  background: white;
+  color: #444;
+  padding: 25px;
+  border-radius: 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.card h3 {
+  color: #6a5acd;
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.35);
+}
